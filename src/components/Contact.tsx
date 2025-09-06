@@ -86,7 +86,7 @@ const Contact = () => {
                 <Button 
                   size="lg"
                   className="bg-primary hover:bg-primary-dark text-primary-foreground px-8"
-                  onClick={() => window.open('https://t.me/yourgroup', '_blank')}
+                  onClick={() => window.open('https://t.me/+JfANXldSXvthOTI0', '_blank')}
                 >
                   <Users className="w-5 h-5 mr-2" />
                   Join Telegram Group
