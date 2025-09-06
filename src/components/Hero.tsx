@@ -37,7 +37,10 @@ const Hero = () => {
                 size="lg" 
                 className="border-primary text-primary hover:bg-primary-light px-8 py-6 text-lg"
               >
-                View Features
+                <a href="#premium" >
+                View Premium
+
+                </a>
               </Button>
             </div>
 

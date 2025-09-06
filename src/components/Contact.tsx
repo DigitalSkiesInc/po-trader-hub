@@ -38,7 +38,7 @@ const Contact = () => {
                 onClick={() => window.open('mailto:support@example.com', '_blank')}
               >
                 <Mail className="w-4 h-4 mr-2" />
-                support@example.com
+                digitalskies1@gmail.com
               </Button>
             </CardContent>
           </Card>
@@ -59,7 +59,7 @@ const Contact = () => {
               <Button 
                 variant="outline" 
                 className="w-full border-primary text-primary hover:bg-primary-light mb-3"
-                onClick={() => window.open('https://t.me/yourgroup', '_blank')}
+                onClick={() => window.open('https://t.me/+JfANXldSXvthOTI0', '_blank')}
               >
                 <Send className="w-4 h-4 mr-2" />
                 Contact on Telegram

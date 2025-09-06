@@ -91,9 +91,9 @@ const Footer = () => {
             </div>
             <div className="flex items-center space-x-6">
               <a href="mailto:support@example.com" className="text-sm text-muted-foreground hover:text-foreground transition-colors">
-                support@example.com
+                digitalskies1@gmail.com
               </a>
-              <a href="https://t.me/yourgroup" className="text-sm text-muted-foreground hover:text-foreground transition-colors">
+              <a href="https://t.me/+JfANXldSXvthOTI0" className="text-sm text-muted-foreground hover:text-foreground transition-colors">
                 Telegram
               </a>
             </div>
