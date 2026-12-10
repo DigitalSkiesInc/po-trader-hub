@@ -202,16 +202,7 @@ const PrivacyPolicy = () => (
         <h1 className="text-3xl font-bold tracking-tight text-foreground md:text-4xl">
           Privacy Policy
         </h1>
-        <p className="mt-3 text-muted-foreground">Last updated: [December 2026]</p>
-      </div>
-
-      <div className="mb-8 rounded-xl border border-primary/20 bg-primary/5 p-5 md:p-6">
-        <p className="font-semibold text-foreground">Starter template</p>
-        <p className="mt-2 text-sm leading-6 text-muted-foreground">
-          This page is sample content to help you prepare your policy. Replace
-          each prompt with details about your actual data practices and have the
-          finished policy reviewed before publishing.
-        </p>
+        <p className="mt-3 text-muted-foreground">Last updated: December 2026</p>
       </div>
 
       <article className="rounded-2xl border border-border bg-card p-6 shadow-sm md:p-10">
