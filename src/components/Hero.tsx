@@ -11,13 +11,12 @@ const Hero = () => {
           <div className="space-y-8">
             <div className="space-y-4">
               <h1 className="text-4xl lg:text-6xl font-bold text-foreground leading-tight">
-                Automate your{" "}
-                <span className="text-primary">Pocket Option</span> trades with{" "}
-                <span className="text-primary">smart signal execution</span>
+                All your{" "}
+                <span className="text-primary">Essential trading tools</span> trades with{" "}
+                <span className="text-primary">in one place</span>
               </h1>
               <p className="text-xl text-muted-foreground leading-relaxed">
-                Execute Telegram trade signals automatically, customize trading settings per channel, 
-                and track your performance with advanced analytics.
+                Know which assets are best to trade on Pocket options, get 24/7 signals from our bots, a fully fledged course to help get better at Binary Options trading and statistics to help you analyse performance.
               </p>
             </div>
 

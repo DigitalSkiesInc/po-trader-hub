@@ -1,4 +1,4 @@
-import { Smartphone } from "lucide-react";
+import { Link } from "react-router-dom";
 
 const Footer = () => {
   return (
@@ -16,7 +16,7 @@ const Footer = () => {
               />
               </div>
               <span className="text-lg font-semibold text-foreground">
-                PO Signal Trader
+                PO Expert Trader
               </span>
             </div>
             <p className="text-muted-foreground text-sm leading-relaxed">
@@ -67,9 +67,9 @@ const Footer = () => {
           <div className="space-y-4">
             <h4 className="font-semibold text-foreground">Legal</h4>
             <nav className="space-y-2">
-              <a href="#" className="block text-sm text-muted-foreground hover:text-foreground transition-colors">
+              <Link to="/privacy-policy" className="block text-sm text-muted-foreground hover:text-foreground transition-colors">
                 Privacy Policy
-              </a>
+              </Link>
               <a href="#" className="block text-sm text-muted-foreground hover:text-foreground transition-colors">
                 Terms of Service
               </a>
@@ -90,8 +90,8 @@ const Footer = () => {
               © 2025 PO Expert Trader. All rights reserved.
             </div>
             <div className="flex items-center space-x-6">
-              <a href="mailto:support@example.com" className="text-sm text-muted-foreground hover:text-foreground transition-colors">
-                digitalskies1@gmail.com
+              <a href="mailto:info@digitalskies-tech.com" className="text-sm text-muted-foreground hover:text-foreground transition-colors">
+                info@digitalskies-tech.com
               </a>
               <a href="https://t.me/+JfANXldSXvthOTI0" className="text-sm text-muted-foreground hover:text-foreground transition-colors">
                 Telegram

@@ -4,23 +4,23 @@ import { MessageSquare, Settings, TrendingUp, BarChart3 } from "lucide-react";
 const features = [
   {
     icon: MessageSquare,
-    title: "Execute Telegram Signals",
-    description: "Automatically execute trade signals from your favorite Telegram channels with real-time processing and instant execution."
+    title: "Market Scan",
+    description: "Scan for assets that are best to trade before you begin your trading session. We help you identify best assets to trade as well as provide real time info on their suitability to be traded."
   },
   {
     icon: Settings,
-    title: "Custom Trading Settings",
-    description: "Configure unique trading parameters for each signal channel, including stake amounts, martingale strategies, and risk management."
+    title: "Trading Course",
+    description: "Our trading course equips you with both basic and advanced trading concepts. Learn concepts such as risk management, discipline, psychology and chart analysis to help you get better at trading."
   },
   {
     icon: TrendingUp,
-    title: "Advanced Money Management",
-    description: "Implement sophisticated money management strategies with stop-loss, take-profit, and progressive betting systems."
+    title: "Bot Trading",
+    description: "Trade with bots that are built on top of well tested strategies.Our bots use a combination of our own algorithms and standard indicators to analyse Pocket Options charts and execute trades."
   },
   {
     icon: BarChart3,
-    title: "Performance Analytics",
-    description: "Track your trade performance with detailed analytics, balance progression graphs, and comprehensive win/loss statistics."
+    title: "Trading plan",
+    description: "Create a trading plan so you manage risk arising from over-trading and revenge trading. Our app helps you enforce your plan so emotions such as greed will not get in your way."
   }
 ];
 
