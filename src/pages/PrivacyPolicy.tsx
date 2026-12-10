@@ -207,7 +207,7 @@ const PrivacyPolicy = () => (
 
       <article className="rounded-2xl border border-border bg-card p-6 shadow-sm md:p-10">
         <p className="mb-8 leading-7 text-muted-foreground">
-          This Privacy Policy explains how [Company name] (“we,” “us,” or
+          This Privacy Policy explains how DigitalSkies (“we,” “us,” or
           “our”) collects, uses, and protects information when you use [name of
           website, app, or service]. Update the bracketed text and sections
           below to reflect your practices.
