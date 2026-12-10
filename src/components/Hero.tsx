@@ -12,8 +12,7 @@ const Hero = () => {
             <div className="space-y-4">
               <h1 className="text-4xl lg:text-6xl font-bold text-foreground leading-tight">
                 All your{" "}
-                <span className="text-primary">Essential trading tools</span> trades with{" "}
-                <span className="text-primary">in one place</span>
+                <span className="text-primary">Essential trading tools</span> in one place
               </h1>
               <p className="text-xl text-muted-foreground leading-relaxed">
                 Know which assets are best to trade on Pocket options, get 24/7 signals from our bots, a fully fledged course to help get better at Binary Options trading and statistics to help you analyse performance.
