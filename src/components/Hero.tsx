@@ -66,7 +66,7 @@ const Hero = () => {
             <div className="relative z-10">
               <img
                 src={heroImage}
-                alt="PO Signal Trader App Interface"
+                alt="PO Expert Trader App Interface"
                 className="w-full max-w-md mx-auto rounded-2xl shadow-2xl"
               />
             </div>

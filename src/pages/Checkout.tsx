@@ -148,7 +148,7 @@ const Checkout = () => {
                     <span className="font-medium text-sm">Account Activation</span>
                   </div>
                   <p className="text-sm text-muted-foreground">
-                    You'll be notified via the PO Signal Trader app once your premium account is activated. This typically takes 2-5 minutes.
+                    You'll be notified via the PO Expert Trader app once your premium account is activated. This typically takes 2-5 minutes.
                   </p>
                 </div>
               </CardContent>

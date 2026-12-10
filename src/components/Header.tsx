@@ -19,7 +19,7 @@ const Header = () => {
               />
             </div>
             <span className="text-xl font-semibold text-foreground">
-              PO Signal Trader
+              PO Expert Trader
             </span>
           </div>
 

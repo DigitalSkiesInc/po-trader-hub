@@ -87,7 +87,7 @@ const Footer = () => {
         <div className="border-t border-border mt-12 pt-8">
           <div className="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
             <div className="text-sm text-muted-foreground">
-              © 2025 PO Signal Trader. All rights reserved.
+              © 2025 PO Expert Trader. All rights reserved.
             </div>
             <div className="flex items-center space-x-6">
               <a href="mailto:support@example.com" className="text-sm text-muted-foreground hover:text-foreground transition-colors">

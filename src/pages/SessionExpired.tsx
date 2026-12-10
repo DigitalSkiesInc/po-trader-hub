@@ -38,7 +38,7 @@ const SessionExpired = () => {
               >
                 <Button className="w-full" variant="default">
                   <Smartphone className="w-4 h-4 mr-2" />
-                  Download PO Signal Trader App
+                  Download PO Expert Trader App
                 </Button>
               </a>
             </div>
