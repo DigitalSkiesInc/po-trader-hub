@@ -70,6 +70,9 @@ const Footer = () => {
               <Link to="/privacy-policy" className="block text-sm text-muted-foreground hover:text-foreground transition-colors">
                 Privacy Policy
               </Link>
+              <Link to="/delete-account" className="block text-sm text-muted-foreground hover:text-foreground transition-colors">
+                Delete Account
+              </Link>
               <a href="#" className="block text-sm text-muted-foreground hover:text-foreground transition-colors">
                 Terms of Service
               </a>
